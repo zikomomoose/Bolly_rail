@@ -1,0 +1,1 @@
+window.ADS={SERVER_URL:'https://your-app.up.railway.app',PROVIDER:'gam',ADSENSE_CLIENT:'',ADSENSE_BANNER_SLOT:'',GAM_PATHS:{banner:'/123/bollywood_banner_320x50',rewarded:'/123/bollywood_rewarded'}};
